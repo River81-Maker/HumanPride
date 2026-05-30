@@ -7,19 +7,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --black: #0b0a0c;
-    --dark: #111015;
-    --card: #18161c;
-    --border: rgba(196,132,122,0.13);
-    --gold: #c4847a;
-    --gold-light: #d9a09a;
-    --gold-dim: rgba(196,132,122,0.14);
-    --white: #e5e4e2;
-    --grey: #a8a9ad;
-    --light-grey: #c8c9cd;
-    --platinum: #e5e4e2;
-    --silver: #a8a9ad;
-    --rose: #c4847a;
+    --black: #0c0b0d;
+    --dark: #131217;
+    --card: #1a1820;
+    --border: rgba(200,146,122,0.13);
+    --gold: #c8927a;
+    --gold-light: #d9a892;
+    --gold-dim: rgba(200,146,122,0.14);
+    --white: #e8e6e3;
+    --grey: #9a9ca3;
+    --light-grey: #c4c6cb;
+    --platinum: #e8e6e3;
+    --silver: #b0b2b8;
+    --rose: #c8927a;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -49,7 +49,7 @@
   }
 
   nav.scrolled {
-    background: rgba(11,10,12,0.94);
+    background: rgba(12,11,13,0.0);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
   }
@@ -89,16 +89,16 @@
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--rose, #c4847a);
-    border: 1px solid var(--rose, #c4847a);
+    color: var(--rose, #c8927a);
+    border: 1px solid var(--rose, #c8927a);
     padding: 8px 22px;
     text-decoration: none;
     transition: background 0.2s, color 0.2s;
   }
 
   .nav-cta:hover {
-    background: var(--rose, #c4847a);
-    color: var(--black);
+    background: linear-gradient(135deg, #d0d2d6, #e8e6e3);
+    color: #0c0b0d;
   }
 
   /* hamburger */
@@ -136,7 +136,7 @@
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(ellipse 80% 60% at 50% 50%, rgba(196,132,122,0.04) 0%, transparent 70%),
+      radial-gradient(ellipse 80% 60% at 50% 50%, rgba(200,146,122,0.04) 0%, transparent 70%),
       radial-gradient(ellipse 40% 40% at 20% 80%, rgba(168,169,173,0.03) 0%, transparent 60%),
       radial-gradient(ellipse 40% 40% at 80% 20%, rgba(168,169,173,0.03) 0%, transparent 60%);
   }
@@ -158,20 +158,20 @@
     width: 110px;
     height: 110px;
     border-radius: 50%;
-    background: radial-gradient(circle at 38% 32%, #2d1f2a, #130e16);
-    border: 1px solid rgba(196,132,122,0.35);
+    background: radial-gradient(circle at 38% 32%, #252330, #0e0d12);
+    border: 1px solid rgba(200,146,122,0.35);
     display: flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 40px;
     position: relative;
-    box-shadow: 0 0 60px rgba(196,132,122,0.10), inset 0 1px 0 rgba(196,132,122,0.22);
+    box-shadow: 0 0 60px rgba(200,146,122,0.10), inset 0 1px 0 rgba(200,146,122,0.22);
     animation: badgePulse 4s ease-in-out infinite;
   }
 
   @keyframes badgePulse {
-    0%, 100% { box-shadow: 0 0 60px rgba(196,132,122,0.10), inset 0 1px 0 rgba(196,132,122,0.22); }
-    50% { box-shadow: 0 0 90px rgba(196,132,122,0.20), inset 0 1px 0 rgba(196,132,122,0.32); }
+    0%, 100% { box-shadow: 0 0 60px rgba(200,146,122,0.10), inset 0 1px 0 rgba(200,146,122,0.22); }
+    50% { box-shadow: 0 0 90px rgba(200,146,122,0.20), inset 0 1px 0 rgba(200,146,122,0.32); }
   }
 
   .hero-badge svg { width: 60px; height: 60px; }
@@ -222,8 +222,8 @@
     font-weight: 600;
     letter-spacing: 3px;
     text-transform: uppercase;
-    background: var(--rose, #c4847a);
-    color: var(--black);
+    background: linear-gradient(135deg, #d0d2d6, #e8e6e3);
+    color: #0c0b0d;
     border: none;
     padding: 14px 36px;
     cursor: pointer;
@@ -232,7 +232,7 @@
     display: inline-block;
   }
 
-  .btn-primary:hover { background: var(--rose-light, #d9a09a); transform: translateY(-1px); }
+  .btn-primary:hover { background: linear-gradient(135deg, #dcdee2, #f0eeeb); transform: translateY(-1px); }
 
   .btn-ghost {
     font-family: 'Barlow Condensed', sans-serif;
@@ -276,7 +276,7 @@
   .scroll-line {
     width: 1px;
     height: 40px;
-    background: linear-gradient(to bottom, var(--silver, #a8a9ad), transparent);
+    background: linear-gradient(to bottom, #c8c9cd, transparent);
     animation: scrollPulse 2s ease-in-out infinite;
   }
 
@@ -293,7 +293,7 @@
   /* ── DIVIDER ── */
   .divider {
     height: 1px;
-    background: linear-gradient(to right, transparent, var(--rose, #c4847a), var(--platinum, #e5e4e2), var(--rose, #c4847a), transparent);
+    background: linear-gradient(to right, transparent, #b0b2b8, #e8e6e3, #c8927a, #e8e6e3, #b0b2b8, transparent);
     opacity: 0.25;
     margin: 0 80px;
   }
@@ -323,7 +323,7 @@
     display: block;
     width: 32px;
     height: 1px;
-    background: var(--rose, #c4847a);
+    background: linear-gradient(135deg, #d0d2d6, #e8e6e3);
   }
 
   .section-title {
@@ -365,7 +365,7 @@
     font-family: 'Bebas Neue', sans-serif;
     font-size: 64px;
     letter-spacing: 2px;
-    background: linear-gradient(135deg, #c4847a, #e5e4e2);
+    background: linear-gradient(135deg, #c8927a, #e5e4e2);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -407,7 +407,7 @@
     position: absolute;
     top: 0; left: 0; right: 0;
     height: 2px;
-    background: linear-gradient(to right, var(--rose, #c4847a), var(--silver, #a8a9ad), transparent);
+    background: linear-gradient(to right, #e8e6e3, #c8927a, #b0b2b8, transparent);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.4s ease;
@@ -461,7 +461,7 @@
   }
 
   .manifesto-quote em {
-    background: linear-gradient(135deg, #c4847a, #e5e4e2, #a8a9ad);
+    background: linear-gradient(135deg, #c8927a, #e5e4e2, #a8a9ad);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -522,8 +522,8 @@
   .form-submit {
     width: 100%;
     padding: 16px;
-    background: var(--rose, #c4847a);
-    color: var(--black);
+    background: linear-gradient(135deg, #d0d2d6, #e8e6e3);
+    color: #0c0b0d;
     font-family: 'Barlow Condensed', sans-serif;
     font-size: 12px;
     font-weight: 700;
@@ -534,7 +534,7 @@
     transition: background 0.2s;
   }
 
-  .form-submit:hover { background: linear-gradient(135deg, var(--rose-light, #d9a09a), var(--silver-light, #c8c9cd)); }
+  .form-submit:hover { background: linear-gradient(135deg, #d6d8dd, #f0eeeb, #d9a892); }
 
   /* ── FOOTER ── */
   footer {
@@ -636,12 +636,208 @@
     .footer-links { flex-wrap: wrap; justify-content: center; }
     .hero-title { font-size: 64px; }
   }
+
+  /* ── UNDER CONSTRUCTION ── */
+  .uc-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .uc-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 70% 60% at 50% 45%, rgba(200,146,122,0.05) 0%, transparent 65%),
+      radial-gradient(ellipse 40% 40% at 15% 85%, rgba(176,178,184,0.04) 0%, transparent 55%),
+      radial-gradient(ellipse 35% 35% at 85% 15%, rgba(176,178,184,0.04) 0%, transparent 55%);
+  }
+
+  .uc-lines {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0.16;
+  }
+
+  .uc-lines svg { width: 100%; height: 100%; }
+
+  /* corner brackets */
+  .uc-corner {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    opacity: 0.35;
+  }
+  .uc-corner.tl { top: 36px; left: 48px; border-top: 1px solid #e8e6e3; border-left: 1px solid #e8e6e3; }
+  .uc-corner.tr { top: 36px; right: 48px; border-top: 1px solid #e8e6e3; border-right: 1px solid #e8e6e3; }
+  .uc-corner.bl { bottom: 36px; left: 48px; border-bottom: 1px solid #e8e6e3; border-left: 1px solid #e8e6e3; }
+  .uc-corner.br { bottom: 36px; right: 48px; border-bottom: 1px solid #e8e6e3; border-right: 1px solid #e8e6e3; }
+
+  .uc-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+  }
+
+  .uc-badge {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 32%, #252330, #0e0d12);
+    border: 1px solid rgba(200,146,122,0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 36px;
+    box-shadow: 0 0 60px rgba(200,146,122,0.10), 0 0 120px rgba(176,178,184,0.06), inset 0 1px 0 rgba(200,146,122,0.22);
+    animation: badgePulse 4s ease-in-out infinite;
+    opacity: 0;
+    animation: badgePulse 4s ease-in-out infinite, fadeUp 0.8s 0.2s ease forwards;
+  }
+
+  .uc-badge svg { width: 52px; height: 52px; }
+
+  .uc-eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #c8927a;
+    margin-bottom: 16px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.4s ease forwards;
+  }
+
+  .uc-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(72px, 14vw, 160px);
+    letter-spacing: 8px;
+    line-height: 0.88;
+    background: linear-gradient(160deg, #e8e6e3 0%, #c4c6cb 40%, #c8927a 65%, #e8e6e3 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 28px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.55s ease forwards;
+  }
+
+  .uc-sub {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.9;
+    letter-spacing: 1px;
+    color: #b0b2b8;
+    max-width: 480px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.7s ease forwards;
+  }
+
+  .uc-divider {
+    width: 120px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c4c6cb, #c8927a, #c4c6cb, transparent);
+    margin: 36px auto;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.85s ease forwards;
+  }
+
+  .uc-notify-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #9a9ca3;
+    margin-bottom: 16px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.95s ease forwards;
+  }
+
+  .uc-form {
+    display: flex;
+    gap: 0;
+    width: 100%;
+    max-width: 420px;
+    opacity: 0;
+    animation: fadeUp 0.8s 1.05s ease forwards;
+  }
+
+  .uc-input {
+    flex: 1;
+    background: transparent;
+    border: 1px solid rgba(176,178,184,0.2);
+    border-right: none;
+    color: #e8e6e3;
+    font-family: 'Barlow', sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    padding: 13px 20px;
+    outline: none;
+    transition: border-color 0.2s;
+    letter-spacing: 0.5px;
+  }
+
+  .uc-input::placeholder { color: #6a6b70; }
+  .uc-input:focus { border-color: rgba(200,146,122,0.45); }
+
+  .uc-btn {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #c4c6cb, #e8e6e3, #c8927a);
+    color: #0c0b0d;
+    border: none;
+    padding: 13px 28px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 0.2s, transform 0.2s;
+  }
+
+  .uc-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+
+  .uc-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 44px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #6a6b70;
+    opacity: 0;
+    animation: fadeUp 0.8s 1.2s ease forwards;
+  }
+
+  .uc-dot { color: #c8927a; font-size: 16px; }
+
+  @media (max-width: 600px) {
+    .uc-corner.tl, .uc-corner.tr, .uc-corner.bl, .uc-corner.br { display: none; }
+    .uc-form { flex-direction: column; }
+    .uc-input { border-right: 1px solid rgba(176,178,184,0.2); border-bottom: none; }
+    .uc-btn { width: 100%; padding: 14px; }
+  }
+
 </style>
 </head>
 <body>
 
 <!-- NAV -->
-<nav id="navbar">
+<nav id="navbar" style="display:none">
   <a href="#" class="nav-logo">Human<span>Pride</span></a>
   <ul class="nav-links">
     <li><a href="#mission">Mission</a></li>
@@ -664,178 +860,35 @@
   <a href="#join" class="mobile-nav-link">Join</a>
 </div>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-lines">
+<!-- UNDER CONSTRUCTION -->
+<section class="uc-hero">
+  <div class="uc-bg"></div>
+  <div class="uc-lines">
     <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-      <line x1="-100" y1="800" x2="600" y2="-100" stroke="#c4847a" stroke-width="0.8"/>
-      <line x1="200" y1="900" x2="900" y2="-50" stroke="#a8a9ad" stroke-width="0.5"/>
-      <line x1="800" y1="950" x2="1600" y2="-50" stroke="#c4847a" stroke-width="0.8"/>
-      <line x1="1100" y1="900" x2="400" y2="50" stroke="#a8a9ad" stroke-width="0.5"/>
-      <line x1="1440" y1="200" x2="600" y2="900" stroke="#c8c9cd" stroke-width="0.6"/>
+      <line x1="-100" y1="800" x2="600" y2="-100" stroke="#c4c6cb" stroke-width="0.8"/>
+      <line x1="200" y1="900" x2="900" y2="-50" stroke="#b0b2b8" stroke-width="0.5"/>
+      <line x1="800" y1="950" x2="1600" y2="-50" stroke="#c4c6cb" stroke-width="0.8"/>
+      <line x1="1100" y1="900" x2="400" y2="50" stroke="#b0b2b8" stroke-width="0.5"/>
+      <line x1="1440" y1="200" x2="600" y2="900" stroke="#c8927a" stroke-width="0.6"/>
+      <line x1="0" y1="400" x2="1440" y2="500" stroke="#b0b2b8" stroke-width="0.3"/>
     </svg>
   </div>
 
-  <div class="hero-badge">
-    <!-- HP monogram SVG -->
-    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
-      <rect x="8" y="12" width="6" height="36" fill="#c4847a"/>
-      <rect x="8" y="28" width="18" height="6" fill="#c4847a"/>
-      <rect x="20" y="12" width="6" height="36" fill="#c4847a"/>
-      <rect x="32" y="12" width="6" height="36" fill="#c4847a"/>
-      <rect x="32" y="12" width="16" height="6" fill="#c4847a"/>
-      <rect x="32" y="27" width="16" height="6" fill="#c4847a"/>
-      <path d="M48 18 L48 33 Q48 45 38 45 L32 45" stroke="#c4847a" stroke-width="6" fill="none" stroke-linecap="square"/>
-    </svg>
-  </div>
+  <div class="uc-content">
 
-  <p class="hero-eyebrow">Est. by Daniel Nathan Bonilla</p>
-  <h1 class="hero-title">Human Pride</h1>
-  <p class="hero-sub">When We Unite, We Achieve Anything</p>
-  <div class="hero-actions">
-    <a href="#mission" class="btn-primary">Our Mission</a>
-    <a href="#join" class="btn-ghost">Join Us</a>
-  </div>
+    <p class="uc-eyebrow">Human Pride</p>
+    <h1 class="uc-title">Under<br>Construction</h1>
+    <p class="uc-sub">Something extraordinary is being built.<br>When We Unite, We Achieve Anything.</p>
 
-  <div class="hero-scroll">
-    <span>Scroll</span>
-    <div class="scroll-line"></div>
-  </div>
-</section>
+    <div class="uc-divider"></div>
 
-<div class="divider"></div>
-
-<!-- MISSION -->
-<section id="mission">
-  <div class="section">
-    <div class="section-label">Our Mission</div>
-    <h2 class="section-title">Unity Is Our<br>Greatest Strength</h2>
-    <p class="section-body">
-      Human Pride is a movement built on the belief that when people come together — regardless of background, belief, or circumstance — there is no limit to what can be achieved. We champion dignity, resilience, and collective progress for every human being on this planet.
-    </p>
-    <p class="section-body" style="margin-top:20px;">
-      Founded by Daniel Nathan Bonilla, this is not a passive idea. It is a call to action — to build communities, uplift individuals, and demonstrate daily that unity is not a weakness, it is our greatest power.
-    </p>
-
-    <div class="stats-row">
-      <div class="stat">
-        <div class="stat-num">1M+</div>
-        <div class="stat-label">Lives Touched</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">190</div>
-        <div class="stat-label">Countries Represented</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">ONE</div>
-        <div class="stat-label">Human Family</div>
-      </div>
     </div>
-  </div>
+
+  <div class="uc-corner tl"></div>
+  <div class="uc-corner tr"></div>
+  <div class="uc-corner bl"></div>
+  <div class="uc-corner br"></div>
 </section>
-
-<div class="divider"></div>
-
-<!-- PILLARS -->
-<section id="pillars">
-  <div class="section">
-    <div class="section-label">Core Pillars</div>
-    <h2 class="section-title">What We Stand For</h2>
-
-    <div class="pillars-grid">
-      <div class="pillar">
-        <div class="pillar-icon">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-        </div>
-        <div class="pillar-title">Human Dignity</div>
-        <p class="pillar-text">Every individual deserves to be seen, heard, and valued — unconditionally. We stand against dehumanization in all its forms and fight to restore dignity to those who have been stripped of it.</p>
-      </div>
-      <div class="pillar">
-        <div class="pillar-icon">
-          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><circle cx="9" cy="7" r="4"/></svg>
-        </div>
-        <div class="pillar-title">Collective Action</div>
-        <p class="pillar-text">Change does not come from individuals acting in isolation. It emerges when communities align around a shared purpose. We build the infrastructure for meaningful, coordinated action.</p>
-      </div>
-      <div class="pillar">
-        <div class="pillar-icon">
-          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        </div>
-        <div class="pillar-title">Shared Achievement</div>
-        <p class="pillar-text">When one of us rises, we all rise. We celebrate collective wins and ensure that progress is distributed, not hoarded — building systems where success multiplies across communities.</p>
-      </div>
-      <div class="pillar">
-        <div class="pillar-icon">
-          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <div class="pillar-title">Resilience</div>
-        <p class="pillar-text">Adversity is inevitable. Defeat is optional. We cultivate the mental, emotional, and communal strength to endure, adapt, and emerge stronger from every challenge we face together.</p>
-      </div>
-      <div class="pillar">
-        <div class="pillar-icon">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        </div>
-        <div class="pillar-title">Global Unity</div>
-        <p class="pillar-text">Borders are drawn by governments. Humanity is drawn by something deeper. We transcend geographic and cultural divides to build a global community rooted in shared human values.</p>
-      </div>
-      <div class="pillar">
-        <div class="pillar-icon">
-          <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
-        </div>
-        <div class="pillar-title">Empowerment</div>
-        <p class="pillar-text">We do not create dependency — we create capability. Every program, initiative, and resource we offer is designed to empower individuals to lift themselves and their communities.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MANIFESTO -->
-<section id="manifesto" class="manifesto">
-  <p class="manifesto-quote">
-    "There is no challenge too great, no divide too wide, no darkness too deep —<br>
-    <em>when humanity stands as one.</em>"
-  </p>
-  <p class="manifesto-author">— Daniel Nathan Bonilla, Founder · Human Pride</p>
-</section>
-
-<!-- JOIN -->
-<section id="join">
-  <div class="join-section">
-    <div class="join-left">
-      <div class="section-label">Join The Movement</div>
-      <h2 class="section-title">Be Part of<br>Something Greater</h2>
-      <p class="section-body">
-        Human Pride is more than an organization — it is a commitment. A commitment to show up for your fellow human being, to unite around shared purpose, and to prove every day that together we are unstoppable.
-      </p>
-      <p class="section-body" style="margin-top:16px;">
-        Sign up to receive updates, join community initiatives, and become a pillar of the movement.
-      </p>
-    </div>
-    <div class="join-form">
-      <div class="form-row">
-        <input type="text" class="form-input" placeholder="First Name">
-        <input type="text" class="form-input" placeholder="Last Name">
-      </div>
-      <input type="email" class="form-input" placeholder="Email Address">
-      <input type="text" class="form-input" placeholder="City / Country">
-      <button class="form-submit">Join Human Pride</button>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">Human<span>Pride</span></div>
-  <ul class="footer-links">
-    <li><a href="#mission">Mission</a></li>
-    <li><a href="#pillars">Pillars</a></li>
-    <li><a href="#manifesto">Manifesto</a></li>
-    <li><a href="#join">Join</a></li>
-    <li><a href="#">Contact</a></li>
-  </ul>
-  <div class="footer-copy">© 2025 Human Pride. All rights reserved.</div>
-</footer>
 
 <script>
   // Sticky nav
